@@ -25,5 +25,41 @@
     "tipo": "Pedido",
     "id_pedido": 1,
     "id_email": 3
+  },
+  {
+    "destinatario": "ignacio.marcotee@gmail.com",
+    "asunto": "Confirmación de compra - Pedido N° 2",
+    "mensaje": "Hola ignacio pepito:\n\nTu compra fue registrada con éxito. Pedido N° 2 (2026-08-07 00:38:50).\n\nDetalle:\n - PAQ-001 | Paquete Bariloche 7 noches - hotel 4 estrellas, aéreo y traslados incluidos | Cant: 1 | Subtotal: $850000\n\nTotal abonado: $850000\n\nEl pedido se encuentra PENDIENTE DE ENTREGA. Te avisaremos cuando sea entregado.\n\nGracias por confiar en nosotros.\nAIRSKY",
+    "fecha_envio": "2026-08-07 00:38:50",
+    "tipo": "Confirmación",
+    "id_pedido": 2,
+    "id_email": 4
+  },
+  {
+    "destinatario": "paquetes@airsky.com.ar",
+    "asunto": "Nuevo pedido N° 2 pendiente de entrega",
+    "mensaje": "Se registró el pedido N° 2 del cliente pepito, ignacio (DNI 48042148, ignacio.marcotee@gmail.com).\n\nProductos del sector:\n - PAQ-001 | Paquete Bariloche 7 noches - hotel 4 estrellas, aéreo y traslados incluidos | Cant: 1\n\nTotal del pedido: $850000\nEstado: PENDIENTE DE ENTREGA.",
+    "fecha_envio": "2026-08-07 00:38:50",
+    "tipo": "Pedido",
+    "id_pedido": 2,
+    "id_email": 5
+  },
+  {
+    "destinatario": "ignacio.marcotee@gmail.com",
+    "asunto": "Confirmación de compra - Pedido N° 3",
+    "mensaje": "Hola ignacio pepito:\n\nTu compra fue registrada con éxito. Pedido N° 3 (2026-08-07 00:46:25).\n\nDetalle:\n - PAQ-001 | Paquete Bariloche 7 noches - hotel 4 estrellas, aéreo y traslados incluidos | Cant: 2 | Subtotal: $1700000\n\nTotal abonado: $1700000\n\nEl pedido se encuentra PENDIENTE DE ENTREGA. Te avisaremos cuando sea entregado.\n\nGracias por confiar en nosotros.\nAIRSKY",
+    "fecha_envio": "2026-08-07 00:46:25",
+    "tipo": "Confirmación",
+    "id_pedido": 3,
+    "id_email": 6
+  },
+  {
+    "destinatario": "paquetes@airsky.com.ar",
+    "asunto": "Nuevo pedido N° 3 pendiente de entrega",
+    "mensaje": "Se registró el pedido N° 3 del cliente pepito, ignacio (DNI 48042148, ignacio.marcotee@gmail.com).\n\nProductos del sector:\n - PAQ-001 | Paquete Bariloche 7 noches - hotel 4 estrellas, aéreo y traslados incluidos | Cant: 2\n\nTotal del pedido: $1700000\nEstado: PENDIENTE DE ENTREGA.",
+    "fecha_envio": "2026-08-07 00:46:25",
+    "tipo": "Pedido",
+    "id_pedido": 3,
+    "id_email": 7
   }
 ]

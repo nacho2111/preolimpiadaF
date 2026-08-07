@@ -88,6 +88,13 @@ async function enviarEmailsDeConfirmacion(store, pedido, cliente, detalles) {
   }
 }
 
+// espera la promesa pero solo hasta los milisegundos que le pasan, despues sigue
+function conTope(promesa, ms) {
+  let reloj;
+  const tope = new Promise((seguir) => { reloj = setTimeout(seguir, ms); });
+  return Promise.race([promesa, tope]).finally(() => clearTimeout(reloj));
+}
+
 async function crearPedido(store, idCliente, items, medioPago) {
   const cliente = await store.get('cliente', idCliente);
   if (!cliente || cliente.estado !== 'Activo') throw new Error('Cliente inexistente o inactivo.');
@@ -136,8 +143,13 @@ async function crearPedido(store, idCliente, items, medioPago) {
     id_pedido: pedido.id_pedido
   });
 
-  // 5) y por ultimo los correos
-  await enviarEmailsDeConfirmacion(store, pedido, cliente, detalles);
+  // 5) y por ultimo los correos. si en 12 segundos no terminaron no dejamos
+  // esperando al cliente: la compra ya quedo hecha y los mails siguen saliendo
+  // por atras. en hostings que bloquean el puerto 587 esto es lo que evita que
+  // la pantalla se quede trabada
+  const correos = enviarEmailsDeConfirmacion(store, pedido, cliente, detalles)
+    .catch((error) => console.warn('[Correo] No se pudo completar el envío:', error.message));
+  await conTope(correos, 12000);
 
   return { pedido, detalles };
 }

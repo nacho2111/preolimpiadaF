@@ -5,5 +5,19 @@
     "id_pago": 1,
     "id_pedido": 1,
     "id_venta": 1
+  },
+  {
+    "fecha_venta": "2026-08-07 00:38:50",
+    "total": 850000,
+    "id_pago": 2,
+    "id_pedido": 2,
+    "id_venta": 2
+  },
+  {
+    "fecha_venta": "2026-08-07 00:46:25",
+    "total": 1700000,
+    "id_pago": 3,
+    "id_pedido": 3,
+    "id_venta": 3
   }
 ]

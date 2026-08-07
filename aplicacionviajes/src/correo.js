@@ -33,7 +33,15 @@ function cargarConfig() {
       // gmail muestra la clave de aplicacion de a 4 letras, esos espacios no van
       auth: { user: config.usuario, pass: String(config.contrasena).replace(/\s/g, '') },
       // sin esto el antivirus mete su certificado y salta "self-signed certificate"
-      tls: { rejectUnauthorized: false }
+      tls: { rejectUnauthorized: false },
+      // reusa la misma conexion para todos los mails del pedido, sino cada uno
+      // tarda casi 4 segundos en volver a saludar y loguearse
+      pool: true,
+      // por defecto nodemailer espera 2 minutos, y si el hosting bloquea el
+      // puerto 587 se queda ahi colgado. mejor que se rinda rapido
+      connectionTimeout: 8000,
+      greetingTimeout: 6000,
+      socketTimeout: 10000
     });
   }
 
