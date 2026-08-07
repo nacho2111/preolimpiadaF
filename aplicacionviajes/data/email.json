@@ -61,5 +61,50 @@
     "tipo": "Pedido",
     "id_pedido": 3,
     "id_email": 7
+  },
+  {
+    "destinatario": "ignacio.marcotee@gmail.com",
+    "asunto": "Confirmación de compra - Pedido N° 4",
+    "mensaje": "Hola ignacio pepito:\n\nTu compra fue registrada con éxito. Pedido N° 4 (2026-08-07 00:54:27).\n\nDetalle:\n - PAQ-003 | Paquete Río de Janeiro 7 noches - all inclusive con aéreo | Cant: 1 | Subtotal: $1450000\n\nTotal abonado: $1450000\n\nEl pedido se encuentra PENDIENTE DE ENTREGA. Te avisaremos cuando sea entregado.\n\nGracias por confiar en nosotros.\nAIRSKY",
+    "fecha_envio": "2026-08-07 00:54:27",
+    "tipo": "Confirmación",
+    "id_pedido": 4,
+    "id_email": 8
+  },
+  {
+    "destinatario": "paquetes@airsky.com.ar",
+    "asunto": "Nuevo pedido N° 4 pendiente de entrega",
+    "mensaje": "Se registró el pedido N° 4 del cliente pepito, ignacio (DNI 48042148, ignacio.marcotee@gmail.com).\n\nProductos del sector:\n - PAQ-003 | Paquete Río de Janeiro 7 noches - all inclusive con aéreo | Cant: 1\n\nTotal del pedido: $1450000\nEstado: PENDIENTE DE ENTREGA.",
+    "fecha_envio": "2026-08-07 00:54:27",
+    "tipo": "Pedido",
+    "id_pedido": 4,
+    "id_email": 9
+  },
+  {
+    "destinatario": "ignacio.marcotee@gmail.com",
+    "asunto": "Confirmación de compra - Pedido N° 5",
+    "mensaje": "Hola ignacio pepito:\n\nTu compra fue registrada con éxito. Pedido N° 5 (2026-08-07 00:57:47).\n\nDetalle:\n - PAQ-004 | Paquete Miami 14 noches - hotel frente al mar con aéreo | Cant: 1 | Subtotal: $1900000\n\nTotal abonado: $1900000\n\nEl pedido se encuentra PENDIENTE DE ENTREGA. Te avisaremos cuando sea entregado.\n\nGracias por confiar en nosotros.\nAIRSKY",
+    "fecha_envio": "2026-08-07 00:57:47",
+    "tipo": "Confirmación",
+    "id_pedido": 5,
+    "id_email": 10
+  },
+  {
+    "destinatario": "paquetes@airsky.com.ar",
+    "asunto": "Nuevo pedido N° 5 pendiente de entrega",
+    "mensaje": "Se registró el pedido N° 5 del cliente pepito, ignacio (DNI 48042148, ignacio.marcotee@gmail.com).\n\nProductos del sector:\n - PAQ-004 | Paquete Miami 14 noches - hotel frente al mar con aéreo | Cant: 1\n\nTotal del pedido: $1900000\nEstado: PENDIENTE DE ENTREGA.",
+    "fecha_envio": "2026-08-07 00:57:47",
+    "tipo": "Pedido",
+    "id_pedido": 5,
+    "id_email": 11
+  },
+  {
+    "destinatario": "ignacio.marcotee@gmail.com",
+    "asunto": "Pedido N° 5 entregado",
+    "mensaje": "Hola ignacio:\n\nTu pedido N° 5 fue ENTREGADO el 2026-08-07 00:59:12. ¡Buen viaje!\n\nAIRSKY",
+    "fecha_envio": "2026-08-07 00:59:12",
+    "tipo": "Pedido",
+    "id_pedido": 5,
+    "id_email": 12
   }
 ]

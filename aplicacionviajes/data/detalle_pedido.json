@@ -22,5 +22,21 @@
     "id_pedido": 3,
     "id_producto": 1,
     "id_detalle": 3
+  },
+  {
+    "cantidad": 1,
+    "precio_unitario": 1450000,
+    "subtotal": 1450000,
+    "id_pedido": 4,
+    "id_producto": 3,
+    "id_detalle": 4
+  },
+  {
+    "cantidad": 1,
+    "precio_unitario": 1900000,
+    "subtotal": 1900000,
+    "id_pedido": 5,
+    "id_producto": 12,
+    "id_detalle": 5
   }
 ]

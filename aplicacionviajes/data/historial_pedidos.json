@@ -4,5 +4,11 @@
     "estado_final": "Anulado",
     "id_pedido": 1,
     "id_historial": 1
+  },
+  {
+    "fecha_entrega": "2026-08-07 00:59:12",
+    "estado_final": "Entregado",
+    "id_pedido": 5,
+    "id_historial": 2
   }
 ]

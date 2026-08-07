@@ -22,5 +22,21 @@
     "estado": "Aprobado",
     "id_pedido": 3,
     "id_pago": 3
+  },
+  {
+    "fecha_pago": "2026-08-07 00:54:27",
+    "monto": 1450000,
+    "medio_pago": "Tarjeta",
+    "estado": "Aprobado",
+    "id_pedido": 4,
+    "id_pago": 4
+  },
+  {
+    "fecha_pago": "2026-08-07 00:57:47",
+    "monto": 1900000,
+    "medio_pago": "Tarjeta",
+    "estado": "Aprobado",
+    "id_pedido": 5,
+    "id_pago": 5
   }
 ]

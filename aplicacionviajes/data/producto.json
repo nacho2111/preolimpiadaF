@@ -25,7 +25,7 @@
     "descripcion": "Paquete Río de Janeiro 7 noches - all inclusive con aéreo",
     "tipo_producto": "Paquete",
     "precio": 1450000,
-    "stock": 10,
+    "stock": 9,
     "estado": "Activo",
     "id_categoria": 1
   },
@@ -35,7 +35,7 @@
     "descripcion": "Paquete Miami 14 noches - hotel frente al mar con aéreo",
     "tipo_producto": "Paquete",
     "precio": 1900000,
-    "stock": 12,
+    "stock": 11,
     "estado": "Activo",
     "id_categoria": 1
   },

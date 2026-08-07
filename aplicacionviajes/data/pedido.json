@@ -19,5 +19,19 @@
     "total": 1700000,
     "id_cliente": 2,
     "id_pedido": 3
+  },
+  {
+    "fecha_pedido": "2026-08-07 00:54:27",
+    "estado": "Pendiente",
+    "total": 1450000,
+    "id_cliente": 2,
+    "id_pedido": 4
+  },
+  {
+    "fecha_pedido": "2026-08-07 00:57:47",
+    "estado": "Entregado",
+    "total": 1900000,
+    "id_cliente": 2,
+    "id_pedido": 5
   }
 ]
