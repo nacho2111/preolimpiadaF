@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AIRSKY - Agencia de viajes</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <nav class="barra" id="barra"></nav>
+
+  <header class="hero" id="inicio">
+    <!-- las fotos del fondo -->
+    <div class="fotos-hero" aria-hidden="true">
+      <img src="img/bariloche.jpg" alt="">
+      <img src="img/rio.jpg" alt="">
+      <img src="img/madrid.jpg" alt="">
+      <img src="img/iguazu.jpg" alt="">
+      <img src="img/miami.jpg" alt="">
+      <img src="img/mendoza.jpg" alt="">
+    </div>
+
+    <div class="interior">
+      <h1>Tu próximo viaje empieza en <span>AIRSKY</span></h1>
+      <p class="bajada">Paquetes nacionales e internacionales, pasajes aéreos, hoteles y alquiler de autos.
+         Elegí tu destino y viajá tranquilo.</p>
+    </div>
+  </header>
+
+  <section class="seccion" id="paquetes">
+    <div class="titulo">
+      <h2>Paquetes destacados</h2>
+      <div class="raya"></div>
+    </div>
+
+    <div class="grilla-destinos">
+      <article class="destino">
+        <div class="foto"><span class="etiqueta">8 días · 7 noches</span>
+          <img src="img/rio.jpg" alt="Río de Janeiro"></div>
+        <div class="cuerpo">
+          <div class="lugar">Río de Janeiro</div>
+          <div class="incluye">Hotel + Vuelo + All inclusive</div>
+          <div class="pie-tarjeta">
+            <div class="precio">$ 1.450.000<small>por persona</small></div>
+            <button class="boton chico reservar" data-id="3" data-codigo="PAQ-003"
+                    data-desc="Paquete Río de Janeiro 7 noches - all inclusive con aéreo"
+                    data-precio="1450000">Reservar</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="destino">
+        <div class="foto"><span class="etiqueta">8 días · 7 noches</span>
+          <img src="img/bariloche.jpg" alt="Bariloche"></div>
+        <div class="cuerpo">
+          <div class="lugar">Bariloche</div>
+          <div class="incluye">Hotel + Vuelo + Traslados</div>
+          <div class="pie-tarjeta">
+            <div class="precio">$ 850.000<small>por persona</small></div>
+            <button class="boton chico reservar" data-id="1" data-codigo="PAQ-001"
+                    data-desc="Paquete Bariloche 7 noches - hotel 4 estrellas, aéreo y traslados incluidos"
+                    data-precio="850000">Reservar</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="destino">
+        <div class="foto"><span class="etiqueta">15 días · 14 noches</span>
+          <img src="img/miami.jpg" alt="Miami"></div>
+        <div class="cuerpo">
+          <div class="lugar">Miami</div>
+          <div class="incluye">Hotel frente al mar + Vuelo</div>
+          <div class="pie-tarjeta">
+            <div class="precio">$ 1.900.000<small>por persona</small></div>
+            <button class="boton chico reservar" data-id="12" data-codigo="PAQ-004"
+                    data-desc="Paquete Miami 14 noches - hotel frente al mar con aéreo"
+                    data-precio="1900000">Reservar</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="destino">
+        <div class="foto"><span class="etiqueta">9 días · 8 noches</span>
+          <img src="img/madrid.jpg" alt="Madrid"></div>
+        <div class="cuerpo">
+          <div class="lugar">Madrid</div>
+          <div class="incluye">Hotel céntrico + Vuelo</div>
+          <div class="pie-tarjeta">
+            <div class="precio">$ 1.750.000<small>por persona</small></div>
+            <button class="boton chico reservar" data-id="13" data-codigo="PAQ-005"
+                    data-desc="Paquete Madrid 8 noches - hotel céntrico con aéreo"
+                    data-precio="1750000">Reservar</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="destino">
+        <div class="foto"><span class="etiqueta">6 días · 5 noches</span>
+          <img src="img/iguazu.jpg" alt="Cataratas del Iguazú"></div>
+        <div class="cuerpo">
+          <div class="lugar">Cataratas del Iguazú</div>
+          <div class="incluye">Hotel + Media pensión + Excursiones</div>
+          <div class="pie-tarjeta">
+            <div class="precio">$ 620.000<small>por persona</small></div>
+            <button class="boton chico reservar" data-id="2" data-codigo="PAQ-002"
+                    data-desc="Paquete Cataratas del Iguazú 5 noches - media pensión y excursiones"
+                    data-precio="620000">Reservar</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="destino">
+        <div class="foto"><span class="etiqueta">6 días · 5 noches</span>
+          <img src="img/mendoza.jpg" alt="Mendoza"></div>
+        <div class="cuerpo">
+          <div class="lugar">Mendoza</div>
+          <div class="incluye">Hotel + Vuelo + Tour de bodegas</div>
+          <div class="pie-tarjeta">
+            <div class="precio">$ 700.000<small>por persona</small></div>
+            <button class="boton chico reservar" data-id="14" data-codigo="PAQ-006"
+                    data-desc="Paquete Mendoza 5 noches - hotel, aéreo y tour de bodegas"
+                    data-precio="700000">Reservar</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="centrado ver-todos">
+      <a class="boton" href="catalogo.html">Ver todos los paquetes</a>
+    </div>
+  </section>
+
+  <footer class="pie-grande" id="contacto">
+    <div class="cols">
+      <div>
+        <h4>Contacto</h4>
+        <p>✉ contacto@airsky.com.ar</p>
+        <p>☎ +54 9 11 5555-4567</p>
+        <p>📍 Av. Corrientes 1234, Buenos Aires</p>
+      </div>
+      <div>
+        <h4>Paquetes</h4>
+        <a href="catalogo.html">Ver todos los paquetes</a>
+        <a href="index.html#paquetes">Destacados</a>
+        <a href="ayuda.html">Cómo comprar</a>
+      </div>
+      <div>
+        <h4>Cuenta</h4>
+        <a href="ingreso.html">Iniciar sesión</a>
+        <a href="ingreso.html#registro">Registrarse</a>
+      </div>
+      <div>
+        <h4>Seguinos</h4>
+        <div class="redes">
+          <a href="#" title="Facebook">f</a>
+          <a href="#" title="Instagram">◎</a>
+          <a href="#" title="X">✕</a>
+        </div>
+      </div>
+    </div>
+    <div class="barra-abajo">© 2026 AIRSKY · Agencia de viajes</div>
+  </footer>
+
+  <script src="js/comun.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>
